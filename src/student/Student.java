@@ -5,15 +5,63 @@ public class Student {
 	    private String name;
 	    private String rollNo;
 	    private String email;
-
+	    
+	    // Constructors
 	    public Student() {}
-
+	    
 	    public Student(String name, String rollNo, String email) {
 	        this.name = name;
 	        this.rollNo = rollNo;
 	        this.email = email;
 	    }
-
-	  
+	    
+	    public Student(int studentId, String name, String rollNo, String email) {
+	        this.studentId = studentId;
+	        this.name = name;
+	        this.rollNo = rollNo;
+	        this.email = email;
+	    }
+	    
+	    // Getters and Setters
+	    public int getStudentId() {
+	        return studentId;
+	    }
+	    
+	    public void setStudentId(int studentId) {
+	        this.studentId = studentId;
+	    }
+	    
+	    public String getName() {
+	        return name;
+	    }
+	    
+	    public void setName(String name) {
+	        this.name = name;
+	    }
+	    
+	    public String getRollNo() {
+	        return rollNo;
+	    }
+	    
+	    public void setRollNo(String rollNo) {
+	        this.rollNo = rollNo;
+	    }
+	    
+	    public String getEmail() {
+	        return email;
+	    }
+	    
+	    public void setEmail(String email) {
+	        this.email = email;
+	    }
+	    
+	    @Override
+	    public String toString() {
+	        return "Student{" +
+	               "studentId=" + studentId +
+	               ", name='" + name + '\'' +
+	               ", rollNo='" + rollNo + '\'' +
+	               ", email='" + email + '\'' +
+	               '}';
+	    }
 	}
-
